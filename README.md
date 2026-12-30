@@ -1,3 +1,5 @@
+<a name="amdb-top"></a>
+
 <div align="center">
 
 <a href="https://ihshamim.github.io/AMDb/"><img src="cinema.svg" width="100%" alt="AMDb • All Movie Database"></a>
@@ -14,9 +16,9 @@
 
 ## Tour
 
-<a href="desktop.jpg"><img src="desktop.jpg" width="75%" alt="Desktop in light mode"></a> <a href="mobile.jpg"><img src="mobile.jpg" width="21%" alt="Mobile in dark mode"></a>
+<a href="desktop.jpg"><img src="desktop.jpg" width="73%" alt="Desktop in light mode"></a> <a href="mobile.jpg"><img src="mobile.jpg" width="25%" alt="Mobile in dark mode"></a>
 
-Select a screenshot to enlarge it. The [responsive preview](preview.html) is also [available live](https://ihshamim.github.io/AMDb/preview.html).
+Select a screenshot to enlarge it. [Try the responsive preview](https://ihshamim.github.io/AMDb/preview.html) at 320, 390, 768 or 1024 px.
 
 ## Features
 
@@ -84,4 +86,4 @@ Built by [IH Shamim](https://github.com/ihshamim) · [All rights reserved](LICEN
 
 This product uses the [TMDB API](https://www.themoviedb.org/) but is not endorsed or certified by TMDB. Artwork and videos belong to their respective owners.
 
-<p align="center"><a href="#readme">↑ Back to top</a></p>
+<p align="center"><a href="#amdb-top">↑ Back to top</a></p>
