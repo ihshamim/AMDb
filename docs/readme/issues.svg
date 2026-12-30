@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 56" width="208" height="50">
+<title>Report an issue</title><style>path{animation:pulse 3s ease-in-out infinite alternate}@keyframes pulse{to{opacity:.64}}@media(prefers-reduced-motion:reduce){path{animation:none}}</style>
+<rect x="1" y="1" width="230" height="54" rx="14" fill="#21283b" stroke="#ffffff42"/>
+<path d="M22 15h25v20H35l-8 7v-7h-5z" stroke="white" fill="none" stroke-linejoin="round" stroke-width="2.4"/>
+<text x="58" y="34" font-size="17" fill="white" font-family="Arial,sans-serif" font-weight="bold">Report an issue</text></svg>
