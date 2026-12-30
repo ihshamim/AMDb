@@ -7,7 +7,7 @@
 <meta name="description" content="Explore trending movies, compare ratings, watch trailers and build a personal watchlist.">
 <link rel="icon" href="assets/images/logo.svg">
 <link rel="preconnect" href="https://image.tmdb.org">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=10">
 </head>
 <body>
 <header>
@@ -22,8 +22,8 @@
 <button data-list="movie/popular">Popular</button>
 <button data-list="movie/now_playing">Now playing</button>
 <button data-list="movie/top_rated">Top rated</button>
-<button data-list="favorites">♥ Favorites</button>
-<button data-list="watchlist">＋ Watchlist</button>
+<button data-list="favorites">Favorites</button>
+<button data-list="watchlist">Watchlist</button>
 </nav>
 <div class="bar"><h2 id="title">Trending</h2>
 <select aria-label="Genre" id="genre"><option value="">All genres</option></select>
@@ -37,5 +37,5 @@
 <dialog id="info" aria-label="Movie details"><button class="close" aria-label="Close details">×</button><article></article></dialog>
 <dialog id="video" aria-label="Trailer"><button class="close" aria-label="Close trailer">×</button></dialog>
 <script>const TMDB_API_KEY = "15d2ea6d0dc1d476efbca3eba2b9bbfb";</script>
-<script src="assets/js/app.js"></script>
+<script src="assets/js/app.js?v=10"></script>
 </body></html>
