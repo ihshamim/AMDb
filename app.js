@@ -35,8 +35,9 @@ $('#theme').onclick=()=>{
 }
 const cache=new Map()
 async function api(path,params={},signal){
-  const url=new URL('https://api.themoviedb.org/3/'+path)
-  url.search=new URLSearchParams({...params,api_key:TMDB_API_KEY})
+  const proxy=typeof MOVIE_PROXY==='string' && MOVIE_PROXY
+  const url=new URL(path,proxy||'https://api.themoviedb.org/3/')
+  url.search=new URLSearchParams(proxy?params:{...params,api_key:TMDB_API_KEY})
   const hit=cache.get(url.href)
   if(hit && Date.now()-hit.time<300000) return hit.data
   const ctl=new AbortController()

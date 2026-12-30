@@ -24,6 +24,10 @@ h1{font-size:clamp(30px,4vw,60px);letter-spacing:-.045em;line-height:1.05;margin
 #hero button:not(.primary){background:#232735da;border-color:#ffffff44}
 nav{overflow:auto;padding:6px 3px;margin:22px -3px 12px;white-space:nowrap;scrollbar-width:thin}
 .bar,.actions{flex-wrap:wrap}
+#status:not(:empty){margin-bottom:18px}
+#status button{margin-left:6px}
+#hero .actions button{min-width:44px}
+@media(max-width:420px){nav{gap:6px;flex-wrap:wrap}nav button{flex:auto;font-size:13px;padding:0 8px}}
 .bar{margin-bottom:20px}
 h2{margin:0 auto 0 0;letter-spacing:-.03em;overflow-wrap:anywhere}
 #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,175px),1fr));gap:26px 18px}
