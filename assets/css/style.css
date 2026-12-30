@@ -37,7 +37,7 @@ h1{margin:14px 0;font-size:clamp(35px,3.85vw,66px);letter-spacing:-.048em;max-wi
 .meta strong,.poster span{color:#ffda77}
 .meta span+span{border-left:1px solid #fff6;padding-left:14px}
 #hero p{color:#edf0f7;max-width:min(55%,59ch);margin:14px 0 23px;font-size:15px;line-height:1.6;-webkit-line-clamp:3;animation:rise .46s ease-out;overflow-wrap:anywhere}
-#hero p,.card strong{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
+#hero p{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
 #hero button{background:#151825ba;border-color:#ffffff54;backdrop-filter:blur(12px)}
 #hero .primary,.primary{color:white;background:var(--red);border-color:transparent}
 #hero .actions button{padding:0 22px;min-height:46px}
@@ -56,14 +56,14 @@ select{padding:0 10px;font-size:13px}
 #status:not(:empty){margin-bottom:16px}
 #status button{color:var(--fg);margin-left:8px}
 #grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:22px 18px}
-.card{min-width:0;border-radius:17px;background:var(--panel);border:1px solid var(--line);transition:box-shadow .25s,transform .25s,border-color .25s}
+.card{display:flex;flex-direction:column;min-width:0;border-radius:17px;background:var(--panel);border:1px solid var(--line);transition:box-shadow .25s,transform .25s,border-color .25s}
 .enter{animation:rise .36s backwards}
-.poster,.loading{aspect-ratio:2/3;width:100%;display:block;overflow:hidden;padding:0;border:0;background:var(--hover);border-radius:16px 16px 0 0;position:relative}
+.poster,.loading{flex:none;aspect-ratio:2/3;width:100%;display:block;overflow:hidden;padding:0;border:0;background:var(--hover);border-radius:16px 16px 0 0;position:relative}
 .poster img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s}
 img.placeholder{object-fit:contain;padding:24%;background:var(--hover)}
 .poster span{position:absolute;left:10px;bottom:10px;background:#080b13ed;border:1px solid #fff2;border-radius:8px;font-size:13px;padding:4px 8px}
-.card strong{margin:12px 13px 0;line-height:1.35;min-height:2.7em;overflow-wrap:anywhere;-webkit-line-clamp:2;letter-spacing:-.02em}
-.card .actions{padding:3px 6px 7px 13px;gap:0}
+.card strong{margin:12px 13px 0;line-height:1.35;overflow-wrap:anywhere;letter-spacing:-.02em}
+.card .actions{margin-top:auto;padding:3px 6px 7px 13px;gap:0}
 .card small{margin-right:auto;color:var(--soft);font-variant-numeric:tabular-nums}
 .card .actions button{border:none;color:var(--soft)}
 .card .actions button[aria-pressed=true]{color:var(--accent)}
@@ -101,6 +101,7 @@ iframe{width:100%;aspect-ratio:16/9;border:0;display:block}
  h1{max-width:80%}
  #hero p{max-width:72%}
  .arrows span{display:none}
+ #hero:before{background:linear-gradient(90deg,#060814ed,#060814a6 64%,#06081433),linear-gradient(0deg,#06081499,transparent)}
 }
 @media(max-width:760px){
  header{flex-wrap:wrap;gap:8px;padding:12px 0}
@@ -108,12 +109,13 @@ iframe{width:100%;aspect-ratio:16/9;border:0;display:block}
  header a img{width:32px;height:32px}
  .search{order:4;flex-basis:100%;max-width:none}
  #hero{min-height:322px;padding:24px;justify-content:flex-end;border-radius:18px}
- #hero:before{background:linear-gradient(0deg,#060813fc,#060813a8 62%,#06081340)}
+
  h1{font-size:30px;max-width:100%;margin:10px 0}
  #hero p{max-width:100%;margin:10px 0 16px;-webkit-line-clamp:2;font-size:14px}
  #hero .actions button{padding:0 14px;min-height:44px}
  .arrows{top:12px;right:12px;bottom:auto;gap:5px}
- #hero small{margin-top:46px}
+ #hero small{margin-top:46px;text-shadow:0 1px 4px #000}
+ #hero:before{background:linear-gradient(0deg,#060813fc,#060813c9 62%,#0608134d)}
  .bar{margin-bottom:15px}
  .bar h2{flex:1;min-width:0}
  .bar .filter-toggle{display:inline-flex!important;padding:0 12px}
@@ -140,11 +142,13 @@ iframe{width:100%;aspect-ratio:16/9;border:0;display:block}
  .arrows{top:10px;right:10px}
 }
 @media(max-width:374px){
- nav button{font-size:11.5px}
+ nav button{font-size:12px}
  header{gap:5px}
  header a{font-size:20px;gap:5px}
  .card .actions{padding:2px 1px 4px 6px}
  #hero .actions button{font-size:13px;padding:0 10px}
- article img{float:none;width:35%}
+ article img{width:28%;margin-right:12px}
+ article h2{font-size:20px}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+
