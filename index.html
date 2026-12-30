@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AMDb | All Movie Database</title>
 <meta name="description" content="Explore trending movies, compare ratings, watch trailers and build a personal watchlist.">
-<link rel="icon" href="logo.svg">
+<link rel="icon" href="assets/images/logo.svg">
 <link rel="preconnect" href="https://image.tmdb.org">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <header>
-<a href="./"><img width="36" height="36" src="logo.svg" alt="">AMDb</a>
+<a href="./"><img width="36" height="36" src="assets/images/logo.svg" alt="">AMDb</a>
 <div class="search"><input id="q" type="search" aria-label="Search movies" autocomplete="off" list="suggest" placeholder="Search movies…"><datalist id="suggest"></datalist><button id="mic" hidden aria-label="Voice search">🎙</button></div>
 <button id="theme" aria-label="Switch theme">☀</button>
 </header>
@@ -37,5 +37,5 @@
 <dialog id="info" aria-label="Movie details"><button class="close" aria-label="Close details">×</button><article></article></dialog>
 <dialog id="video" aria-label="Trailer"><button class="close" aria-label="Close trailer">×</button></dialog>
 <script>const TMDB_API_KEY = "15d2ea6d0dc1d476efbca3eba2b9bbfb";</script>
-<script src="app.js"></script>
+<script src="assets/js/app.js"></script>
 </body></html>

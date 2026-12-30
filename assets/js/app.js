@@ -57,8 +57,8 @@ function poster(m){
   const img=make('img')
   img.alt=m.title
   img.loading='lazy'
-  img.onerror=()=>{img.onerror=null;img.src='logo.svg'}
-  img.src=m.poster_path?pic(m.poster_path):'logo.svg'
+  img.onerror=()=>{img.onerror=null;img.src='assets/images/logo.svg'}
+  img.src=m.poster_path?pic(m.poster_path):'assets/images/logo.svg'
   return img
 }
 const date=m=>m.release_date?.slice(0,4)||'TBA'
@@ -261,4 +261,3 @@ function route(){
 window.onpopstate=route
 load()
 route()
-
