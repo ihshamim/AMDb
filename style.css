@@ -1,0 +1,59 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--bg:#0d0f14;--fg:#f8f8fc;--panel:#1b1e27;--muted:#adb2c2;--line:#313541}
+[data-theme=light]{color-scheme:light;--bg:#f6f7fb;--fg:#181922;--panel:white;--line:#d6dae5;--muted:#555f73}
+body{margin:auto;max-width:1520px;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif;padding:0 4%}
+header,header a,.bar,nav,.actions,.search{display:flex;align-items:center;gap:10px}
+header{padding:18px 0;justify-content:space-between}
+header a{font-size:26px;font-weight:850;letter-spacing:-1px;text-decoration:none}
+a{color:inherit}
+button,input,select{color:inherit;border:1px solid var(--line);background:var(--panel);font:600 14px system-ui;border-radius:12px;padding:0 15px;min-height:44px;max-width:100%}
+button,select{cursor:pointer}
+button{transition:background .2s,transform .2s}
+button:hover,select:hover{border-color:#f43748}
+button:active{transform:scale(.96)}
+button[aria-pressed=true],.primary{background:#cb1732;color:white;border-color:transparent}
+:focus-visible{outline:3px solid #459aff;outline-offset:2px}
+.search{width:min(45vw,520px);margin-left:auto}
+input{width:100%;min-width:0;font-size:16px;font-weight:400}
+#hero{background-size:cover;background-position:center 30%;border-radius:24px;min-height:370px;padding:4%;display:flex;flex-direction:column;justify-content:end;color:white;isolation:isolate;position:relative;overflow:hidden}
+#hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#060914f7,transparent),linear-gradient(0deg,#070913bd,transparent);z-index:-1}
+#hero:empty,[hidden]{display:none!important}
+h1{font-size:clamp(30px,4vw,60px);letter-spacing:-.045em;line-height:1.05;margin:14px 0 0;max-width:19ch;text-wrap:balance}
+#hero p{max-width:56ch;color:#e3e4ec;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#hero small{letter-spacing:.14em;font-weight:700;color:#ffb2b9}
+#hero button:not(.primary){background:#232735da;border-color:#ffffff44}
+nav{overflow:auto;padding:6px 3px;margin:22px -3px 12px;white-space:nowrap;scrollbar-width:thin}
+.bar,.actions{flex-wrap:wrap}
+.bar{margin-bottom:20px}
+h2{margin:0 auto 0 0;letter-spacing:-.03em;overflow-wrap:anywhere}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,175px),1fr));gap:26px 18px}
+.card{min-width:0;animation:appear .32s ease}
+.poster{display:block;width:100%;aspect-ratio:2/3;background:var(--panel);border-radius:15px;overflow:hidden;padding:0;position:relative}
+.poster img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.poster:hover img{transform:scale(1.05)}
+.poster span{position:absolute;left:9px;bottom:9px;background:#090b14ed;color:#ffda78;padding:5px 9px;border-radius:8px}
+.card strong{display:block;margin:10px 0 3px;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.card .actions{gap:4px;flex-wrap:nowrap}
+.card button:not(.poster){padding:0;width:44px;font-size:19px}
+.card small{margin-right:auto;color:var(--muted)}
+#more{display:block;margin:32px auto}
+footer{margin-top:60px;padding:28px 0;color:var(--muted);border-top:1px solid var(--line);font-size:14px}
+dialog{border:1px solid var(--line);border-radius:20px;padding:24px;background:var(--bg);color:inherit;width:min(94vw,760px);max-height:88dvh}
+dialog::backdrop{background:#02030acc}
+body:has(dialog[open]){overflow:hidden}
+.close{float:right;margin-left:10px;font-size:22px}
+article img{width:30%;border-radius:12px;float:left;margin:0 20px 15px 0}
+article .actions{clear:both}
+iframe{width:100%;aspect-ratio:16/9;border:none;margin-top:10px}
+.loading{aspect-ratio:2/3;background:var(--panel);border-radius:16px;animation:appear 1s infinite alternate}
+@keyframes appear{from{opacity:.35;transform:translateY(5px)}}
+@media(max-width:680px){
+header{flex-wrap:wrap;padding:12px 0}.search{order:3;width:100%}
+#hero{padding:20px;min-height:330px;background-position:60% center}
+#hero p{font-size:14px}
+.bar h2{width:100%;font-size:21px}
+.bar{gap:6px}select{min-width:0;flex:1;padding:0 4px;font-size:12px}
+#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}
+button{padding:0 11px}dialog{padding:15px}.card strong{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
