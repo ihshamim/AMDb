@@ -2,13 +2,13 @@
 
 <div align="center">
 
-<a href="https://ihshamim.github.io/AMDb/"><img src="cinema.svg" width="100%" alt="AMDb • All Movie Database"></a>
+<a href="https://ihshamim.github.io/AMDb/"><img src="docs/readme/cinema.svg" width="100%" alt="AMDb • All Movie Database"></a>
 
 **Find a film, watch its trailer and save it for movie night.**
 
-<a href="https://ihshamim.github.io/AMDb/"><img src="explore.svg" width="190" alt="Explore movies"></a>
-<a href="https://ihshamim.github.io/AMDb/preview.html"><img src="preview.svg" width="190" alt="Mobile preview"></a>
-<a href="https://github.com/ihshamim/AMDb/issues"><img src="issues.svg" width="190" alt="Report an issue"></a>
+<a href="https://ihshamim.github.io/AMDb/"><img src="docs/readme/explore.svg" width="190" alt="Explore movies"></a>
+<a href="https://ihshamim.github.io/AMDb/preview.html"><img src="docs/readme/preview.svg" width="190" alt="Mobile preview"></a>
+<a href="https://github.com/ihshamim/AMDb/issues"><img src="docs/readme/issues.svg" width="190" alt="Report an issue"></a>
 
 [Tour](#tour) · [Features](#features) · [Local setup](#local-setup) · [Deployment](#deployment) · [Credits](#credits)
 
@@ -16,7 +16,7 @@
 
 ## Tour
 
-<a href="desktop.jpg"><img src="desktop.jpg" width="73%" alt="Desktop in light mode"></a> <a href="mobile.jpg"><img src="mobile.jpg" width="25%" alt="Mobile in dark mode"></a>
+<a href="docs/screenshots/desktop.jpg"><img src="docs/screenshots/desktop.jpg" width="73%" alt="Desktop in light mode"></a> <a href="docs/screenshots/mobile.jpg"><img src="docs/screenshots/mobile.jpg" width="25%" alt="Mobile in dark mode"></a>
 
 Select a screenshot to enlarge it. [Try the responsive preview](https://ihshamim.github.io/AMDb/preview.html) at 320, 390, 768 or 1024 px.
 
@@ -48,10 +48,10 @@ Open [localhost:8000](http://localhost:8000). No build step is required. Live re
 | File | Purpose |
 | --- | --- |
 | [index.html](index.html) | Page structure and API configuration |
-| [style.css](style.css) | Responsive layout, themes and reduced motion |
-| [app.js](app.js) | Search, caching, saved lists and navigation |
+| [style.css](assets/css/style.css) | Responsive layout, themes and reduced motion |
+| [app.js](assets/js/app.js) | Search, caching, saved lists and navigation |
 | [preview.html](preview.html) | Responsive layout checks |
-| [worker.mjs](worker.mjs) | Optional server-side TMDB gateway |
+| [worker.mjs](worker/worker.mjs) | Optional server-side TMDB gateway |
 
 </details>
 
@@ -66,7 +66,7 @@ Configure your own authorized TMDB credentials. Static pages expose client keys.
 
 ### Optional private API setup
 
-Deploy worker.mjs separately as a Cloudflare Worker. Set TMDB_TOKEN as a Worker secret with your own TMDB read token. Bind a rate limiter as LIMITER, for example 60 requests per 60 seconds per IP. Only the ihshamim.github.io origin is accepted. Update the origin for forks. After testing, replace the inline demo key declaration in index.html with `const MOVIE_PROXY = "https://your-worker.example/"`. Revoke the old key if it belongs to you. Never put the token in GitHub Pages.
+Deploy `worker/worker.mjs` separately as a Cloudflare Worker. Set TMDB_TOKEN as a Worker secret with your own TMDB read token. Bind a rate limiter as LIMITER, for example 60 requests per 60 seconds per IP. Only the ihshamim.github.io origin is accepted. Update the origin for forks. After testing, replace the inline demo key declaration in index.html with `const MOVIE_PROXY = "https://your-worker.example/"`. Revoke the old key if it belongs to you. Never put the token in GitHub Pages.
 
 </details>
 
