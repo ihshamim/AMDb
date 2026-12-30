@@ -26,9 +26,9 @@ Select a screenshot to enlarge it. [Try the responsive preview](https://ihshamim
 | --- | --- |
 | Spotlight | Step through featured films or browse Trending, Popular, Now playing and Top rated. |
 | Search | Type a title, choose a suggestion or use voice input in supported browsers. |
-| Filters | Filter loaded movies by genre and year. Sort by rating or release date. Load more to expand the results. |
+| Filters | Open Filters on mobile to narrow loaded movies by genre and year. Sort by rating or release date. Load more to expand the results. |
 | Movie details | View the synopsis, runtime, director and cast. Play an available YouTube trailer or copy a direct link. |
-| Personal lists | Use ♥ for favorites and ＋ for the watchlist. Your lists and theme stay in the current browser. Clearing site storage removes them. |
+| Personal lists | Use the heart for favorites and the bookmark for the watchlist. Your lists and theme stay in the current browser. Clearing site storage removes them. |
 
 ## Local setup
 

@@ -11,7 +11,7 @@ select,a{font:inherit;color:white;background:#323643;border:1px solid #60687e;pa
 iframe{display:block;margin:auto;border:0;max-width:100%;height:calc(100vh - 58px);height:calc(100dvh - 58px)}
 </style>
 <header><select aria-label="Preview width"><option value="320">320 px</option><option value="390" selected>390 px</option><option value="768">768 px</option><option value="1024">1024 px</option></select><a href="./">Open AMDb ↗</a></header>
-<iframe width="390" title="AMDb preview" src="./?preview=layout"></iframe>
+<iframe width="390" title="AMDb preview" src="./?preview=10"></iframe>
 <script>
 document.querySelector('select').onchange=e=>document.querySelector('iframe').width=e.target.value
 </script>
