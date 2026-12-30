@@ -1,1 +1,18 @@
-<!doctype html><meta name="viewport" content="width=device-width,initial-scale=1"><title>AMDb mobile preview</title><style>body{margin:0;background:#333}iframe{display:block;margin:auto;border:0;width:min(390px,100%);height:100vh}</style><iframe title="Mobile preview" src="./"></iframe>
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AMDb · Responsive preview</title>
+<style>
+body{margin:0;background:#20232b;color:white;font:15px system-ui;text-align:center}
+header{height:58px;display:flex;align-items:center;justify-content:center;gap:12px}
+select,a{font:inherit;color:white;background:#323643;border:1px solid #60687e;padding:9px;border-radius:8px;text-decoration:none}
+iframe{display:block;margin:auto;border:0;max-width:100%;height:calc(100vh - 58px);height:calc(100dvh - 58px)}
+</style>
+<header><select aria-label="Preview width"><option value="320">320 px</option><option value="390" selected>390 px</option><option value="768">768 px</option><option value="1024">1024 px</option></select><a href="./">Open AMDb ↗</a></header>
+<iframe width="390" title="AMDb preview" src="./?preview=layout"></iframe>
+<script>
+document.querySelector('select').onchange=e=>document.querySelector('iframe').width=e.target.value
+</script>
+</html>

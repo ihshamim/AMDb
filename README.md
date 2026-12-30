@@ -1,39 +1,87 @@
-<img src="logo.svg" width="60" alt="AMDb">
+<div align="center">
 
-# AMDb · All Movie Database
+<a href="https://ihshamim.github.io/AMDb/"><img src="cinema.svg" width="100%" alt="AMDb • All Movie Database"></a>
 
-[Explore movies](https://ihshamim.github.io/AMDb/) · [Report a problem](https://github.com/ihshamim/AMDb/issues)
+**Find a film, watch its trailer and save it for movie night.**
 
-Browse today's trending films, switch between five featured titles, or look up a specific movie. Open a poster for the synopsis, cast, director, runtime and a trailer when available.
+<a href="https://ihshamim.github.io/AMDb/"><img src="explore.svg" width="190" alt="Explore movies"></a>
+<a href="https://ihshamim.github.io/AMDb/preview.html"><img src="preview.svg" width="190" alt="Mobile preview"></a>
+<a href="https://github.com/ihshamim/AMDb/issues"><img src="issues.svg" width="190" alt="Report an issue"></a>
 
-| Control | What it does |
-| --- | --- |
-| Search | Type a title or use voice input in supported browsers. Suggestions appear after results arrive. |
-| Genre, year and sorting | Narrow or reorder loaded titles. Load more to expand the selection. |
-| ♥ and ＋ | Keep favorites and a separate watchlist in this browser. Clearing site storage removes both. |
-| Share link | Copy a direct movie link. Escape closes a trailer or details. |
+[Tour](#tour) · [Features](#features) · [Local setup](#local-setup) · [Deployment](#deployment) · [Credits](#credits)
 
-## Screenshots
+</div>
+
+## Tour
 
 <a href="desktop.jpg"><img src="desktop.jpg" width="75%" alt="Desktop in light mode"></a> <a href="mobile.jpg"><img src="mobile.jpg" width="21%" alt="Mobile in dark mode"></a>
 
-[Open the 390 px preview](https://ihshamim.github.io/AMDb/preview.html)
+Select a screenshot to enlarge it. The [responsive preview](preview.html) is also [available live](https://ihshamim.github.io/AMDb/preview.html).
 
-## Development
+## Features
 
-Serve this directory with `python3 -m http.server 8000` and visit http://localhost:8000. No dependencies or bundler are needed. The page markup lives in index.html, layout in style.css and data, routing and rendering in app.js.
+| Explore | How it works |
+| --- | --- |
+| Spotlight | Step through featured films or browse Trending, Popular, Now playing and Top rated. |
+| Search | Type a title, choose a suggestion or use voice input in supported browsers. |
+| Filters | Filter loaded movies by genre and year. Sort by rating or release date. Load more to expand the results. |
+| Movie details | View the synopsis, runtime, director and cast. Play an available YouTube trailer or copy a direct link. |
+| Personal lists | Use ♥ for favorites and ＋ for the watchlist. Your lists and theme stay in the current browser. Clearing site storage removes them. |
 
-For a fork, configure your own authorized TMDB credentials. Static pages expose client keys. For a private credential, route requests through a server with restricted endpoints and rate limits. Never put a private token in the static files.
+## Local setup
+
+Run these commands with Git and Python 3 installed.
+
+```sh
+git clone https://github.com/ihshamim/AMDb.git
+cd AMDb
+python3 -m http.server 8000
+```
+
+Open [localhost:8000](http://localhost:8000). No build step is required. Live results require network access and an authorized TMDB key.
+
+<details>
+<summary><strong>Project files</strong></summary>
+
+| File | Purpose |
+| --- | --- |
+| [index.html](index.html) | Page structure and API configuration |
+| [style.css](style.css) | Responsive layout, themes and reduced motion |
+| [app.js](app.js) | Search, caching, saved lists and navigation |
+| [preview.html](preview.html) | Responsive layout checks |
+| [worker.mjs](worker.mjs) | Optional server-side TMDB gateway |
+
+</details>
+
+## Deployment
+
+The [Pages workflow](.github/workflows/static.yml) publishes the `main` branch. [Check deployment status](https://github.com/ihshamim/AMDb/actions/workflows/static.yml).
+
+<details>
+<summary><strong>TMDB configuration for forks</strong></summary>
+
+Configure your own authorized TMDB credentials. Static pages expose client keys. For a private credential, route requests through a server with restricted endpoints and rate limits. Never put a private token in the static files.
 
 ### Optional private API setup
 
 Deploy worker.mjs separately as a Cloudflare Worker. Set TMDB_TOKEN as a Worker secret with your own TMDB read token. Bind a rate limiter as LIMITER, for example 60 requests per 60 seconds per IP. Only the ihshamim.github.io origin is accepted. Update the origin for forks. After testing, replace the inline demo key declaration in index.html with `const MOVIE_PROXY = "https://your-worker.example/"`. Revoke the old key if it belongs to you. Never put the token in GitHub Pages.
 
-## Deployment and checks
+</details>
 
-The static Pages workflow publishes main. Test search with punctuation, slow connections, retry, missing posters, saved lists after refresh, deep links, keyboard navigation and both color themes on narrow and wide screens.
+<details>
+<summary><strong>Release checks</strong></summary>
+
+- Check light and dark themes on narrow and wide screens.
+- Search with punctuation, switch lists during loading and retry a failed request.
+- Test saving and removing a title, refreshing, sharing and browser navigation.
+- Check keyboard focus, missing artwork and movies without trailers.
+
+</details>
 
 ## Credits
 
-Created by [IH Shamim](https://github.com/ihshamim). This product uses the TMDB API but is not endorsed or certified by TMDB. Movie artwork and videos belong to their respective owners.
+Built by [IH Shamim](https://github.com/ihshamim) · [All rights reserved](LICENSE)
 
+This product uses the [TMDB API](https://www.themoviedb.org/) but is not endorsed or certified by TMDB. Artwork and videos belong to their respective owners.
+
+<p align="center"><a href="#readme">↑ Back to top</a></p>

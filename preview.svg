@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 56" width="208" height="50">
+<title>Mobile preview</title><style>path{animation:pulse 3s ease-in-out infinite alternate}@keyframes pulse{to{opacity:.64}}@media(prefers-reduced-motion:reduce){path{animation:none}}</style>
+<rect x="1" y="1" width="230" height="54" rx="14" fill="#21283b" stroke="#ffffff42"/>
+<path d="M26 13h17v30H26zM32 38h5" stroke="white" fill="none" stroke-linejoin="round" stroke-width="2.4"/>
+<text x="58" y="34" font-size="17" fill="white" font-family="Arial,sans-serif" font-weight="bold">Mobile preview</text></svg>

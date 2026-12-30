@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 56" width="208" height="50">
+<title>Explore movies</title><style>path{animation:pulse 3s ease-in-out infinite alternate}@keyframes pulse{to{opacity:.64}}@media(prefers-reduced-motion:reduce){path{animation:none}}</style>
+<rect x="1" y="1" width="230" height="54" rx="14" fill="#bd1638" stroke="#ffffff42"/>
+<path d="M26 16v24l18-12Z" stroke="white" fill="none" stroke-linejoin="round" stroke-width="2.4"/>
+<text x="58" y="34" font-size="17" fill="white" font-family="Arial,sans-serif" font-weight="bold">Explore movies</text></svg>
